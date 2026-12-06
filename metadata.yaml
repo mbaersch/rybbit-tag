@@ -1,0 +1,5 @@
+homepage: "https://github.com/mbaersch/rybbit-tag"
+documentation: "https://github.com/mbaersch/rybbit-tag#readme"
+versions:
+  - sha: 48002fe27aae1a3e5fe3261638eaad36cb9063a3
+    changeNotes: Initial release.
