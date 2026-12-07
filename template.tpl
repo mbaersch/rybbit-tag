@@ -19,7 +19,8 @@ ___INFO___
   ],
   "brand": {
     "id": "mbaersch",
-    "displayName": "mbaersch"
+    "displayName": "mbaersch",
+    "thumbnail": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABABAMAAABYR2ztAAAAMFBMVEUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABaPxwLAAAAEHRSTlMA/YvSLk9urQAAAAAAAAAAwX6gVQAAAetJREFUeNrtlL1rFFEUxX/z5mtJBGfYRhDJWlhYxU4QNGMngjKYwnb9aKz0T7LRzpDC3iH2uk1EEGVACEswySC7mzUbZyxm3p23bxNLbXKbeffNmXvePe/cgbP43+El9VOd9v5SUS9cc/fhuNDLlWIyXvjKj7vA9afAoziOkwWKY8o+3HjTvfJkE7i2AEgggpzyxwbA6wVABBnIMWZ/7QLghQ0oIDEBr2zAFuQQSV5aOqRfQucj/JrqjepCYVbws+PxLcwKjABHMre7CxAstwC1Z1a4P0va5ppD9E1AzgjRr4lNAxDkfE1hPTcBodFF2YHvz3Y/zUn1+85nAVyeQjU4tNUcaoBXnaj2z0PdZrh08n2s6kPePeXCCk+aBMCJLMCoodD6VYVdQq2npn7uAofaeN8H+oa48+GES+reS2K5YpvDCZah++285Ps2RQnsPZe8SiyAW14tYNBudIZWBQzSx8COTUGvTT7MG+ZBDchkI8hkGgD8dyngojrSwaQDbE+adG2YT0EZ4s3aaQC8ASGgDNJoTsybcFSbVtTtiVPrAvAWVDvOQSZOrQtABUqsIORHqS5A2UPBVvPiIoZ51urlGAXarjIyO8C+/is54J+rkwMx3Gp2W9/Oigez2gzuAX6s+41jY8DP4t/EH/C6gFVw0f6/AAAAAElFTkSuQmCC"
   },
   "description": "Unofficial Rybbit tag: loads Rybbit (cloud or self-hosted) with optional consent check, pushes ready event with feature flags. Uses Rybbit API (identify, traits, pageview, events, replay).",
   "containerContexts": [
@@ -1921,4 +1922,4 @@ setup: |-
 
 ___NOTES___
 
-Source: https://github.com/mbaersch/rybbit-tag
+Created on 07.12.2026, 00:42:01
