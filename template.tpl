@@ -243,92 +243,90 @@ ___TEMPLATE_PARAMETERS___
         "help": "rybbit.identify / setTraits / clearUserId"
       },
       {
-        "type": "RADIO",
-        "name": "userAction",
-        "displayName": "Action",
-        "radioItems": [
+        "type": "GROUP",
+        "name": "grpUser",
+        "displayName": "",
+        "groupStyle": "NO_ZIPPY",
+        "subParams": [
           {
-            "value": "identify",
-            "displayValue": "Identify"
+            "type": "RADIO",
+            "name": "userAction",
+            "displayName": "Action",
+            "radioItems": [
+              {
+                "value": "identify",
+                "displayValue": "Identify"
+              },
+              {
+                "value": "traits",
+                "displayValue": "Set traits"
+              },
+              {
+                "value": "clear",
+                "displayValue": "Clear user ID (logout)"
+              }
+            ],
+            "simpleValueType": true,
+            "defaultValue": "identify"
           },
           {
-            "value": "traits",
-            "displayValue": "Set traits"
-          },
-          {
-            "value": "clear",
-            "displayValue": "Clear user ID (logout)"
-          }
-        ],
-        "simpleValueType": true,
-        "defaultValue": "identify",
-        "enablingConditions": [
-          {
-            "paramName": "userEnabled",
-            "paramValue": true,
-            "type": "EQUALS"
-          }
-        ]
-      },
-      {
-        "type": "TEXT",
-        "name": "userId",
-        "displayName": "User ID",
-        "simpleValueType": true,
-        "valueHint": "{{User ID}}",
-        "help": "Stored in localStorage. Avoid names or email addresses.",
-        "valueValidators": [
-          {
-            "type": "NON_EMPTY"
-          }
-        ],
-        "enablingConditions": [
-          {
-            "paramName": "userEnabled",
-            "paramValue": true,
-            "type": "EQUALS"
-          },
-          {
-            "paramName": "userAction",
-            "paramValue": "identify",
-            "type": "EQUALS"
-          }
-        ]
-      },
-      {
-        "type": "SIMPLE_TABLE",
-        "name": "userTraits",
-        "displayName": "Traits",
-        "simpleTableColumns": [
-          {
-            "defaultValue": "",
-            "displayName": "Key",
-            "name": "key",
             "type": "TEXT",
+            "name": "userId",
+            "displayName": "User ID",
+            "simpleValueType": true,
+            "valueHint": "{{User ID}}",
+            "help": "Stored in localStorage. Avoid names or email addresses.",
             "valueValidators": [
               {
                 "type": "NON_EMPTY"
               }
+            ],
+            "enablingConditions": [
+              {
+                "paramName": "userAction",
+                "paramValue": "identify",
+                "type": "EQUALS"
+              }
             ]
           },
           {
-            "defaultValue": "",
-            "displayName": "Value",
-            "name": "value",
-            "type": "TEXT"
+            "type": "SIMPLE_TABLE",
+            "name": "userTraits",
+            "displayName": "Traits",
+            "simpleTableColumns": [
+              {
+                "defaultValue": "",
+                "displayName": "Key",
+                "name": "key",
+                "type": "TEXT",
+                "valueValidators": [
+                  {
+                    "type": "NON_EMPTY"
+                  }
+                ]
+              },
+              {
+                "defaultValue": "",
+                "displayName": "Value",
+                "name": "value",
+                "type": "TEXT"
+              }
+            ],
+            "newRowButtonText": "Add trait",
+            "enablingConditions": [
+              {
+                "paramName": "userAction",
+                "paramValue": "clear",
+                "type": "NOT_EQUALS"
+              }
+            ]
           }
         ],
-        "newRowButtonText": "Add trait",
         "enablingConditions": [
           {
             "paramName": "userEnabled",
             "paramValue": true,
             "type": "EQUALS"
-          },
-          {
-            "paramName": "userAction",
-            "paramValue": "clear",
-            "type": "NOT_EQUALS"
           }
         ]
       },
@@ -1922,4 +1920,6 @@ setup: |-
 
 ___NOTES___
 
-Created on 07.12.2026, 00:42:01
+Created on 07.12.2026, 23:04:30
+
+
