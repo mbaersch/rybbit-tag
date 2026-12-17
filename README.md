@@ -10,7 +10,7 @@ self-hosted. It replaces Custom HTML snippets:
 
 This template is not affiliated with or supported by Rybbit.
 
-![Template Status](https://img.shields.io/badge/Community%20Template%20Gallery%20Status-submitted-orange) ![Repo Size](https://img.shields.io/github/repo-size/mbaersch/rybbit-tag) ![License](https://img.shields.io/github/license/mbaersch/rybbit-tag)
+[![Template Status](https://img.shields.io/badge/Community%20Template%20Gallery%20Status-published-green)](https://tagmanager.google.com/gallery/#/owners/mbaersch/templates/rybbit-tag) ![Repo Size](https://img.shields.io/github/repo-size/mbaersch/rybbit-tag) ![License](https://img.shields.io/github/license/mbaersch/rybbit-tag)
 
 
 ## Setup
